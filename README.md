@@ -22,7 +22,3 @@ pip install pandas numpy matplotlib seaborn jupyter
 ## Running the notebooks
 
 Open a notebook in Jupyter and run its cells from top to bottom. Keep the input file paths in each notebook consistent with the locations of the data files.
-
-## Data and attribution
-
-See the README in each project folder and the notes in the notebooks for the input files and their sources. Preserve the original source and citation information when redistributing data.
