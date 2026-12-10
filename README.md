@@ -1,4 +1,5 @@
 # TeV Flares Project
+This project investigates TeV gamma-ray flares from astrophysical sources and their possible connection to high-energy neutrinos. It combines analysis of flare and source catalogues with spectral energy distribution (SED) plots. The SEDs show how the emission is distributed across different energies. 
 
 This repository contains notebooks and code for exploring TeV source catalogues, analysing flare data, and plotting spectral energy distributions (SEDs).
 
