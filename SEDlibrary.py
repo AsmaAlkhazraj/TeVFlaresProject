@@ -1,42 +1,45 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 import numpy as np
+from pathlib import Path
 
 def SEDplt(file_path, source_name):
 
-    rows = []
-    coordinates = {}
+    # CSV files use the column names from the supplied SED catalog.
+    # TXT files retain the original six-column, whitespace-separated format.
+    if Path(file_path).suffix.lower() == ".csv":
+        csv_data = pd.read_csv(file_path, encoding="utf-8-sig")
+        csv_data.columns = csv_data.columns.str.strip()
+        required = ["freq_hz", "nufnu", "nufnu_err"]
+        missing = [column for column in required if column not in csv_data.columns]
+        if missing:
+            raise ValueError(
+                "CSV file is missing required columns: " + ", ".join(missing)
+            )
+        numeric = csv_data[required].apply(pd.to_numeric, errors="raise")
+        if numeric.isna().any().any():
+            raise ValueError("CSV frequency, flux, and flux error must not be empty")
+        # Use the same column positions as the TXT parser below.
+        df = numeric.rename(columns={"freq_hz": 0, "nufnu": 2, "nufnu_err": 3})
+    else:
+        rows = []
 
-    with open(file_path, "r") as f:
+        with open(file_path, "r") as f:
+            for line in f:
+                line = line.strip()
+                if line.startswith("#") or line == "":
+                    continue
 
-        for line in f:
+                # Remove comments such as "; UPPER LIMIT"
+                line = line.split(";")[0]
+                parts = line.split()
+                if len(parts) >= 6:
+                    rows.append([float(x) for x in parts[:6]])
 
-            line = line.strip()
+        df = pd.DataFrame(rows, columns=range(6))
 
-            if line.startswith("#"):
-                # Read coordinates from headers such as:
-                # RA = 13 10 41.66 (197.67359)
-                # Dec = +32 22 51.56 (32.38099)
-                header = line[1:].strip()
-                if "=" in header:
-                    key, value = header.split("=", 1)
-                    key = key.strip().lower()
-                    if key in ("ra", "dec") and value.strip():
-                        coordinates[key] = value.strip()
-                continue
-
-            if line == "":
-                continue
-
-            # Remove comments such as "; UPPER LIMIT"
-            line = line.split(";")[0]
-
-            parts = line.split()
-
-            if len(parts) >= 6:
-                rows.append([float(x) for x in parts[:6]])
-
-    df = pd.DataFrame(rows)
+    if df.empty:
+        raise ValueError("The input file contains no data rows")
 
     # Keep only positive values
     df = df[(df[0] > 0) & (df[2] > 0)]
@@ -88,19 +91,6 @@ def SEDplt(file_path, source_name):
     ax.set_title(f"{source_name} SED")
 
     ax.grid(True)
-
-    # Show the available source coordinates inside the plot.
-    coordinate_lines = [
-        f"{label}: {coordinates[key]}"
-        for key, label in (("ra", "RA"), ("dec", "Dec"))
-        if key in coordinates
-    ]
-    if coordinate_lines:
-        ax.text(
-            0.98, 0.98, "\n".join(coordinate_lines),
-            transform=ax.transAxes,
-            ha="right", va="top", fontsize=10, color="0.3", alpha=0.25,
-        )
 
     # Upper x-axis : Frequency
     # Lower x-axis : Energy

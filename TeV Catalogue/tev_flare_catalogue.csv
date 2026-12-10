@@ -1,0 +1,189 @@
+# TeV flare catalogue
+# Column definitions:
+# SourceNo: Catalogue source identifier
+# Name: Common source name
+# TeVCatName: TeVCat source name
+# RA_deg: Right ascension [deg]
+# Dec_deg: Declination [deg]
+# Type: Astrophysical source classification
+# TeVFlare: TeV flare flag: >=1 means flare reported, 0 means no flare reported
+# FlareStartDate_MJD: Flare start time [MJD]
+# FlareEndDate_MJD: Flare end time [MJD]
+# FlarePeakDate_MJD: Flare peak time [MJD]
+# FlareDurationLiterature: Flare duration as reported in the literature, has various units
+# FlareDetector: Instrument(s) that detected the flare seperated by ;
+# FlareDetectionSignificance: Flare detection significance [sigma]
+# FlareEnergyThreshold_GeV: Lower energy threshold of flare observation [GeV]
+# FlarePeakFlux_cm2_s: Peak integral photon flux [ph cm^-2 s^-1]
+# FlarePeakFluxStatErr_cm2_s: Statistical error on peak integral photon flux [ph cm^-2 s^-1]
+# QuiescentFlux_cm2_s: Quiescent integral photon flux [ph cm^-2 s^-1]
+# QuiescentFluxStatErr_cm2_s: Statistical error on quiescent integral photon flux [ph cm^-2 s^-1]
+# obs_PL_Gamma: Observed power-law photon index
+# obs_PL_Gamma_err: Statistical error on observed power-law photon index
+# obs_LP_alpha: Observed log-parabola alpha parameter
+# obs_LP_alpha_err: Statistical error on observed log-parabola alpha
+# obs_LP_beta: Observed log-parabola beta parameter
+# obs_LP_beta_err: Statistical error on observed log-parabola beta
+# intr_PL_Gamma: Intrinsic power-law photon index
+# intr_PL_Gamma_err: Statistical error on intrinsic power-law photon index
+# intr_LP_alpha: Intrinsic log-parabola alpha parameter
+# intr_LP_alpha_err: Statistical error on intrinsic log-parabola alpha
+# intr_LP_beta: Intrinsic log-parabola beta parameter
+# intr_LP_beta_err: Statistical error on intrinsic log-parabola beta
+# CommentsTeV: Additional comments on the TeV flare
+# ReferencesTeV: Literature reference(s)
+SourceNo,Name,TeVCatName,RA_deg,Dec_deg,Type,TeVFlare,FlareStartDate_MJD,FlareEndDate_MJD,FlarePeakDate_MJD,FlareDurationLiterature,FlareDetector,FlareDetectionSignificance,FlareEnergyThreshold_GeV,FlarePeakFlux_cm2_s,FlarePeakFluxStatErr_cm2_s,QuiescentFlux_cm2_s,QuiescentFluxStatErr_cm2_s,obs_PL_Gamma,obs_PL_Gamma_err,obs_LP_alpha,obs_LP_alpha_err,obs_LP_beta,obs_LP_beta_err,intr_PL_Gamma,intr_PL_Gamma_err,intr_LP_alpha,intr_LP_alpha_err,intr_LP_beta,intr_LP_beta_err,CommentsTeV,ReferencesTeV
+1,PKS 2005-489,TeV J2009-488,302.36249999999995,-48.83111111111111,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,Mariginal high state is reported during 2009 campaign,https://arxiv.org/abs/1111.3331
+2,H 2356-309,TeV J2359-306,359.78925,-30.622972222222224,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+3,PG 1553+113,TeV J1555+111,238.93624999999997,11.194722222222222,HBL,1,56043.0,56044.0,,2 days,MAGIC; H.E.S.S.,22.0,240.0,1.5099999999999998e-11,1.3000000000000001e-12,4.400000000000001e-12,4e-13,4.9,0.3,,,,,,,,,,,Significance & Spectral Index reported by H.E.S.S. . Unclear if the index is observed or intrinsic . It could be observed since the spectrum is very soft,https://arxiv.org/pdf/1501.05087 ; https://arxiv.org/pdf/1408.1975
+4,BL Lacertae,TeV J2202+422,330.68041666666664,42.27777777777778,IBL,1,55740.0,55740.0,,34.6 minutes,VERITAS,,200.0,3.3999999999999996e-10,6e-11,,,3.6,0.4,,,,,,,,,,,,https://arxiv.org/pdf/1211.3073
+4,BL Lacertae,TeV J2202+422,330.68041666666664,42.27777777777778,IBL,2,57188.0,57188.0,,halving time 26 ± 8 min,MAGIC,,100.0,1.5e-10,3e-11,,,,,,,,,,,3.0,0.2,0.8,0.4,Beta at 0.2 TeV,https://arxiv.org/abs/1901.01733
+4,BL Lacertae,TeV J2202+422,330.68041666666664,42.27777777777778,IBL,3,57666.0,57666.0,,rise ≈2.3 h; decay ≈36 min,VERITAS,70.7,200.0,4.2e-10,6e-11,,,,,2.4,0.1,1.8,0.3,,,2.2,0.1,1.4,0.3,,https://arxiv.org/abs/1708.06386 
+4,BL Lacertae,TeV J2202+422,330.68041666666664,42.27777777777778,IBL,4,59881.0,59882.0,,1 day,VERITAS,13.0,350.0,2.4999999999999998e-11,1e-12,,,,,,,,,,,,,,,,"https://arxiv.org/pdf/2607.15435, https://arxiv.org/pdf/2603.19889"
+4,BL Lacertae,TeV J2202+422,330.68041666666664,42.27777777777778,IBL,5,59900.0,59911.0,,11 days,VERITAS,28.0,350.0,2e-11,,,,,,3.5,0.1,1.1,0.1,,,,,,,Peakflux is an approx value taken from VHE lightcurve,"https://arxiv.org/pdf/2607.15435, https://arxiv.org/pdf/2603.19889"
+5,3C 66A,TeV J0222+430,35.67333333333333,43.043194444444445,IBL,1,54740.0,54749.0,,,VERITAS,21.0,200.0,,,,,4.1,0.4,,,,,1.5,0.4,,,,,,https://arxiv.org/abs/0901.4527 ; https://arxiv.org/abs/1011.1053
+6,Markarian 180,TeV J1136+701,174.10999999999999,70.1575,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+7,1ES 0229+200,TeV J0232+202,38.22166666666666,20.272499999999997,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+8,1ES 0347-121,TeV J0349-119,57.345833333333324,-11.977222222222222,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+9,1ES 1011+496,TeV J1015+494,153.76708333333332,49.433611111111105,HBL,1,56694.0,56723.0,,17 observing nights over 2014-02-06 to 2014-03-07; 11.8 h good data,MAGIC,75.0,200.0,2.2999999999999998e-10,1.0000000000000001e-11,8.000000000000001e-11,1.0000000000000001e-11,,,2.8,0.1,1.0,0.1,2.0,0.1,,,,,another quiescent flux given (1.6 ± 0.3) × 10⁻¹¹,https://arxiv.org/pdf/1602.05239 
+10,RGB J0152+017,TeV J0152+017,28.139583333333327,1.7778611111111111,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+11,W Comae,TeV J1221+282,185.3820833333333,28.233055555555556,IBL,1,54537.0,54540.0,54539.0,4 days,VERITAS,8.3,200.0,1.9899999999999997e-11,7e-13,,,3.81,0.35,,,,,,,,,,,Discovery of VHE gamma rays + 2 days flaring in March 2008,https://arxiv.org/pdf/0808.0889 
+11,W Comae,TeV J1221+282,185.3820833333333,28.233055555555556,IBL,2,54624.0,54625.0,54625.0,2 days,VERITAS,10.3,180.0,6.199999999999999e-11,1.1999999999999999e-11,,,3.68,0.22,,,,,,,,,,,"About 2.5–3 times brighter than the March 2008 VHE flare,   average June 7–8 = (5.7 ± 0.6) × 10⁻¹¹ cm⁻² s⁻¹",https://arxiv.org/pdf/0910.3750
+12,1ES 0806+524,TeV J0809+523,122.49583333333332,52.31666666666667,HBL,1,55616.0,55616.0,55616.0,3 hours,MAGIC,7.6,150.0,1.5e-11,2.9999999999999997e-12,3.1e-12,1e-12,2.97,0.29,,,,,2.3,0.52,,,,,one day Flare; Flare peak flux  above 250 GeV = (9.3 ± 1.9)% Crab; Quiescent above 250 GeV = (1.9 ± 0.7)% Crab,https://academic.oup.com/mnras/article/451/1/739/1355351
+13,MAGIC J2001+435,TeV J2001+438,300.315,43.879,IBL,1,55393.0,55393.0,55393.0,1.36 hours,MAGIC,6.3,78.0,1.9e-11,5e-12,,,2.8,0.4,,,,,,,,,,,Source was not detected during the rest of the 2010 campaign; authors explicitly call July 16 the “VHE flare.”,https://bib-pubdb1.desy.de/record/207118/files/AA572.A121.pdf?subformat=pdfa&version=1 
+14,3C 279,TeV J1256-057,194.04624999999996,-5.789444444444444,FSRQ,1,53789.0,53789.0,53789.0,82 minutes,MAGIC,5.1,100.0,5.150000000000001e-10,8.2e-11,,,4.11,0.68,,,,,2.94,0.91,,,,,Spectral index: Γint = 2.94 ± 0.91 for low-EBL/Primack model; Γint = 0.49 ± 1.19 for high-EBL/Stecker fast-evolution mode,https://arxiv.org/pdf/0807.2822 
+14,3C 279,TeV J1256-057,194.04624999999996,-5.789444444444444,FSRQ,2,54116.0,54116.0,54116.0,151 minutes,MAGIC,5.4,150.0,3.8e-11,8e-12,,,3.1,1.1,,,,,,,,,,,,https://arxiv.org/pdf/1101.2522v2
+14,3C 279,TeV J1256-057,194.04624999999996,-5.789444444444444,FSRQ,3,57189.0,57189.0,57189.0,2.2 hours,H.E.S.S.,8.7,66.0,6.5e-11,5.9999999999999995e-12,,,4.2,0.3,,,,,,,,,,,"Given peak flux is for >100 GeV, Average F(>200 GeV) = (7.6 ± 0.7_stat ± 1.5_sys) × 10^-12 cm^-2 s^-1; ",https://arxiv.org/pdf/1906.04996
+15,S5 0716+714,TeV J0721+713,110.47249999999998,71.34333333333333,IBL,1,57040.0,57050.0,57048.0,10 days,MAGIC,18.9,150.0,8.9e-11,1.1e-11,,,4.08,0.22,,,,,2.73,0.28,,,,,,https://arxiv.org/pdf/1807.00413 
+15,S5 0716+714,TeV J0721+713,110.47249999999998,71.34333333333333,IBL,2,57065.0,57070.0,57067.0,5 days,MAGIC,,127.2,,,,,4.64,0.49,,,,,3.65,0.53,,,,,,https://arxiv.org/pdf/1807.00413 
+16,RGB J0710+591,TeV J0710+591,107.61,59.15,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+17,PKS 1424+240,TeV J1427+238,216.74999999999997,23.794444444444448,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+18,M 82,TeV J0955+696,148.9695833333333,69.67944444444444,Starburst,0,,,,,,,,,,,,,,,,,,,,,,,,,
+19,NGC 253,TeV J0047-253,11.885583333333333,-25.29038888888889,Starburst,0,,,,,,,,,,,,,,,,,,,,,,,,,
+20,VER J0521+211,TeV J0521+211,80.43749999999999,21.214277777777777,IBL,1,55162.0,55162.0,55162.0,1 day,VERITAS,,200.0,6.93e-11,,1.8899999999999997e-11,,3.25,0.72,,,,,,,,,,,Crab Flux = 2.1×10−10cm−2s−1,https://arxiv.org/pdf/1308.5017
+20,VER J0521+211,TeV J0521+211,80.43749999999999,21.214277777777777,IBL,2,56628.0,56632.0,56629.0,4 days,VERITAS; MAGIC,62.0,200.0,8.8e-11,4e-12,2.7000000000000004e-11,2e-12,3.1,0.1,,,,,,,,,,,"Sig. from VERITAS, max among the detectors",https://arxiv.org/pdf/2205.02808
+20,VER J0521+211,TeV J0521+211,80.43749999999999,21.214277777777777,IBL,3,58905.0,58910.0,58909.0,6 days,MAGIC,30.46,200.0,,,,,,,,,,,,,,,,,"Lepto-hadronic model is explored, differental peak flux available: 11.10 ± 0.90 × 10^-11 cm^-2 s^-1 TeV^-1",https://arxiv.org/pdf/2412.15836
+21,RBS 0413,TeV J0319+187,49.94583333333332,18.761666666666667,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+22,1ES 0414+009,TeV J0416+010,64.22066666666665,1.089,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+23,1ES 0502+675,TeV J0507+676,76.98416666666665,67.62333333333332,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+24,AP Librae,TeV J1517-243,229.42416666666665,-24.371944444444445,LBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+25,PKS 0447-439,TeV J0449-438,72.36749999999998,-43.836666666666666,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+26,PKS 1510-089,TeV J1512-091,228.21749999999997,-9.106,FSRQ,1,57160.0,57161.0,,2 days,MAGIC,,90.0,4e-11,5e-12,,,4.59,0.75,,,,,3.17,0.8,,,,,,https://arxiv.org/pdf/1610.09416
+26,PKS 1510-089,TeV J1512-091,228.21749999999997,-9.106,FSRQ,2,57537.0,57539.0,57538.0,2 days,H.E.S.S.; MAGIC,,200.0,1.9999999999999998e-10,1e-11,,,4.8,0.1,,,,,2.9,0.2,,,,,"MAGIC spectrum is in log parabola (obs: α = 4.31 ± 0.12stat ± 0.15sys, β = 1.60 ± 0.41stat, EBL corrected: Γ = 3.37 ± 0.09stat ± 0.15sys)",https://arxiv.org/pdf/2012.10254
+27,RX J0648.7+1516,TeV J0648+152,102.19,15.270000000000001,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+28,IC 310,TeV J0316+413,49.17916666666666,41.32472222222223,AGN (unknown type),1,55151.0,55151.0,55151.0,1 day,MAGIC,,120.0,1.6829999999999998e-11,2.4e-12,2.52e-12,3.7e-13,1.96,0.1,,,,,1.85,0.11,,,,,,https://arxiv.org/pdf/1305.5147
+28,IC 310,TeV J0316+413,49.17916666666666,41.32472222222223,AGN (unknown type),2,55204.0,55204.0,55204.0,1 day,MAGIC,,120.0,2.6839999999999998e-11,5.19e-12,2.52e-12,3.7e-13,1.96,0.1,,,,,1.85,0.11,,,,,,https://arxiv.org/pdf/1305.5147
+28,IC 310,TeV J0316+413,49.17916666666666,41.32472222222223,AGN (unknown type),3,56243.0,56244.0,,3.7 hours,MAGIC,32.0,300.0,6.08e-11,2.8999999999999998e-12,,,1.9,0.04,,,,,1.78,0.05,,,,,,https://arxiv.org/pdf/1412.4936
+29,4C +21.35,TeV J1224+213,186.22666666666663,21.379444444444445,FSRQ,1,55364.0,55364.0,55364.0,< 1 day,MAGIC,10.2,70.0,4.56e-10,4.6e-11,,,3.75,0.27,,,,,2.72,0.34,,,,,,"https://arxiv.org/pdf/1403.7534 , https://arxiv.org/pdf/1101.4645"
+30,B3 2247+381,TeV J2250+384,342.5275,38.43277777777777,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+31,SHBL J001355.9-185406,TeV J0013-188,3.4666666666666663,-18.891388888888887,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+32,HESS J1943+213,TeV J1943+213,295.97916666666663,21.302222222222223,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+33,1RXS J101015.9-311909,TeV J1010-313,152.56262499999997,-31.305111111111113,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+34,1ES 1312-423,TeV J1315-426,198.74374999999995,-42.596944444444446,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+35,1ES 1215+303,TeV J1217+301,184.45208333333332,30.101666666666667,HBL,1,55563.0,55620.0,,,MAGIC,9.4,200.0,7.7e-12,9e-13,,,2.96,0.14,,,,,,,,,,,,https://arxiv.org/pdf/1203.0490 
+35,1ES 1215+303,TeV J1217+301,184.45208333333332,30.101666666666667,HBL,2,56330.0,56330.0,56330.0,>1 day,VERITAS,10.5,200.0,5.099999999999999e-11,1e-11,6e-12,1.2e-12,3.7,0.7,,,,,,,,,,,,https://iopscience.iop.org/article/10.3847/1538-4357/836/2/205/pdf
+35,1ES 1215+303,TeV J1217+301,184.45208333333332,30.101666666666667,HBL,3,56696.0,56696.0,56696.0,1 day,VERITAS,46.5,200.0,5e-10,1.0000000000000001e-11,,,3.1,0.1,,,,,,,,,,,,https://iopscience.iop.org/article/10.3847/1538-4357/836/2/205/pdf
+35,1ES 1215+303,TeV J1217+301,184.45208333333332,30.101666666666667,HBL,4,57039.0,57039.0,57039.0,1 day,VERITAS,,200.0,5.3e-11,5e-12,4.2e-12,8e-13,3.0,0.2,,,,,,,,,,,,https://arxiv.org/pdf/2002.04119
+35,1ES 1215+303,TeV J1217+301,184.45208333333332,30.101666666666667,HBL,5,57487.0,57487.0,57487.0,1 day,VERITAS,,200.0,3.7e-11,5e-12,1.3e-11,1e-12,3.1,0.3,,,,,,,,,,,,https://arxiv.org/pdf/2002.04119
+35,1ES 1215+303,TeV J1217+301,184.45208333333332,30.101666666666667,HBL,6,57817.0,57817.0,57817.0,1 day,VERITAS,,200.0,5.9e-11,9e-12,8e-12,8e-13,2.5,0.4,,,,,,,,,,,,https://arxiv.org/pdf/2002.04119
+35,1ES 1215+303,TeV J1217+301,184.45208333333332,30.101666666666667,HBL,7,57844.0,57844.0,57844.0,1 day,VERITAS,,200.0,9.5e-11,5.9999999999999995e-12,,,3.6,0.1,,,,,,,,,,,,https://arxiv.org/pdf/2002.04119
+36,1ES 1741+196,TeV J1743+196,266.005,19.54638888888889,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+37,1ES 0033+595,TeV J0035+598,8.82,59.79,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+38,1ES 1727+502,TeV J1728+502,262.0775,50.21944444444445,HBL,1,56413.0,56419.0,56415.0,6 days,VERITAS,9.3,250.0,1.6e-11,4e-12,5.4999999999999996e-12,1.3999999999999999e-12,2.1,0.3,,,,,1.8,0.3,,,,,,
+39,1ES 0647+250,TeV J0650+250,102.69374999999998,25.05,HBL,1,58819.0,58821.0,,2 days,MAGIC,6.1,100.0,3.8199999999999995e-11,8.8e-12,9.7e-12,2.4e-12,3.73,0.58,,,,,,,,,,,,https://www.aanda.org/articles/aa/full_html/2023/02/aa44477-22/aa44477-22.html
+39,1ES 0647+250,TeV J0650+250,102.69374999999998,25.05,HBL,2,59198.0,59208.0,,10 days,MAGIC,22.9,100.0,7.099999999999999e-11,4.5e-12,9.7e-12,2.4e-12,,,3.16,0.21,1.91,0.68,,,,,,,model at 100 GeV,https://www.aanda.org/articles/aa/full_html/2023/02/aa44477-22/aa44477-22.html
+40,KUV 00311-1938,TeV J0033-193,8.4,-19.35,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+41,PKS 0301-243,TeV J0303-241,45.84787499999999,-24.126627777777777,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+42,RGB J0136+391,TeV J0136+391,24.135416666666668,39.1,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+43,MS 1221.8+2452,TeV J1224+246,186.10083333333333,24.60666666666667,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,A PhD thesis discusses about a flare on this source,https://veritas.sao.arizona.edu/documents/Theses/Shahinyan_phd_thesis.pdf
+44,H 1722+119,TeV J1725+118,261.2679166666666,11.870833333333334,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+45,RBS 0723,TeV J0847+115,131.80374999999998,11.56388888888889,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+46,RX J1136.5+6737,TeV J1136+676,174.12541666666664,67.61777777777777,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+47,S3 0218+35,TeV J0218+359,35.27291666666666,35.93722222222222,FSRQ,1,56863.0,56864.0,56863.0,1 day,MAGIC,5.7,100.0,,,,,3.8,0.61,,,,,2.35,0.75,,,,,G-lensed flare,https://arxiv.org/pdf/1609.01095 
+48,RGB J2243+203,TeV J2243+203,340.9666666666666,20.32,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,Insufficient evidence for a confirmed TeV flare; first VHE discovery during a likely TeV active/high state.,https://bib-pubdb1.desy.de/record/395654/files/Abeysekara_2017_ApJS_233_7.pdf
+49,S4 0954+65,TeV J0958+655,149.6958333333333,65.56527777777778,Blazar,0,,,,,,,,,,,,,,,,,,,,,,,,Discovered during a flaring state,https://arxiv.org/pdf/1801.04138v1
+50,PKS 1441+25,TeV J1443+250,220.98708333333332,25.028888888888886,FSRQ,1,57130.0,57139.0,,10 days,MAGIC; VERITAS,25.5,40.0,8.8e-11,5.9999999999999995e-12,,,,,4.69,0.16,3.2,1.0,3.18,0.15,,,,,,https://arxiv.org/pdf/1512.04435 
+51,S3 1227+25,TeV J1230+253,187.55874999999997,25.301944444444445,IBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+52,S2 0109+22,TeV J0112+227,18.024166666666662,22.74416666666667,IBL,1,57228.0,57228.0,57228.0,1 day,MAGIC,7.24,100.0,9.3e-11,1.3999999999999999e-11,,,3.69,0.2,,,,,3.07,0.3,,,,,,https://academic.oup.com/mnras/article/480/1/879/5049319 
+53,PKS 1440-389,TeV J1443-391,221.00083333333328,-39.13916666666667,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+54,PKS 0625-35,TeV J0626-354,96.74249999999999,-35.49722222222222,AGN (unknown type),1,58423.0,58423.0,58423.0,< 1 day,H.E.S.S.,8.7,200.0,2.43e-11,4.9e-12,6.599999999999999e-12,9e-13,2.9,0.49,,,,,,,,,,,,https://www.aanda.org/articles/aa/full_html/2024/03/aa48063-23/aa48063-23.html
+55,OT 081,TeV J1751+096,267.88675,9.650202777777778,LBL,1,57591.0,57593.0,57593.0,3 days,H.E.S.S.; MAGIC,9.6,55.0,1.3899999999999999e-10,2.3e-11,,,3.67,0.38,,,,,3.27,0.44,,,,,"Both H.E.S.S. and MAGIC observed this flare, Sig. from MAGIC (max among detectors), energy range is also from MAGIC, spectral index also from MAGIC",https://academic.oup.com/mnras/article/540/1/364/7934968 
+56,1ES 2037+521,TeV J2039+523,309.8479166666666,52.330555555555556,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+57,PKS 0736+017,TeV J0739+016,114.82083333333333,1.6033333333333335,FSRQ,1,57072.0,57072.0,57072.0,< 1 day,H.E.S.S.,5.3,100.0,5.7e-11,1.1e-11,,,4.2,0.8,,,,,,,,,,,Both stereo and Mono analysis are presented in this work,https://www.aanda.org/articles/aa/full_html/2020/01/aa35906-19/aa35906-19.html
+58,RGB J2056+496,TeV J2056+496,314.17791666666665,49.66861111111111,Blazar,0,,,,,,,,,,,,,,,,,,,,,,,,,
+59,OJ 287,TeV J0854+201,133.70458333333332,20.099691666666665,BL Lac (class unclear),1,57785.0,57789.0,,< 1 day,MAGIC,6.3,110.0,1.78e-11,2.8e-12,,,3.81,,,,,,,,,,,,,https://iopscience.iop.org/article/10.3847/1538-4357/ad64d0#apjad64d0s2-1
+60,1RXS J023832.6-311658,TeV J0238-312,39.635416666666664,-31.282777777777778,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+61,TXS 0506+056,TeV J0509+056,77.35416666666667,5.702500000000001,Blazar,1,58029.0,58030.0,58030.0,< 1 day,MAGIC,5.7,90.0,8.699999999999998e-11,2e-11,,,3.86,0.32,,,,,,,,,,,,https://iopscience.iop.org/article/10.3847/2041-8213/aad083
+61,TXS 0506+056,TeV J0509+056,77.35416666666667,5.702500000000001,Blazar,2,58057.0,58057.0,58057.0,< 1 day,MAGIC,7.7,90.0,6.1e-11,1.1999999999999999e-11,,,4.0,0.27,,,,,,,,,,,,https://iopscience.iop.org/article/10.3847/2041-8213/aad083
+61,TXS 0506+056,TeV J0509+056,77.35416666666667,5.702500000000001,Blazar,3,58453.0,58455.0,58455.0,< 1 day,MAGIC,5.4,90.0,1.8e-10,3.4e-11,2.7e-11,2.1e-11,3.7,0.2,,,,,,,,,,,,https://iopscience.iop.org/article/10.3847/1538-4357/ac531d
+62,TON 0599,TeV J1159+292,179.88249999999996,29.245555555555555,FSRQ,1,58102.0,58116.0,58103.0,15 days,MAGIC,10.4,80.0,3.1e-10,3e-11,,,,,,,,,1.72,0.08,,,,,,https://academic.oup.com/mnras/article/546/4/stag032/8425355
+63,PGC 2402248,TeV J0733+517,113.36124999999998,51.89830555555555,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+64,1ES 2322-409,TeV J2324-406,351.19999999999993,-40.66,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+65,GRB 190114C,TeV J0338-269,54.504875,-26.946313888888888,GRB,-1,,,,,,,,,,,,,,,,,,,,,,,,"""-1"" means not a flare from a persistent source",
+66,TXS 0210+515,TeV J0214+517,33.57458333333333,51.74777777777778,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+67,TXS 1515-273,TeV J1518-275,229.51504166666666,-27.52622222222222,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+68,GRB 180720B,TeV J0002-029,0.5316666666666666,-2.935,GRB,-1,,,,,,,,,,,,,,,,,,,,,,,,"""-1"" means not a flare from a persistent source",
+69,GRB 190829A,TeV J0258-089,44.543791666666664,-8.957805555555554,GRB,-1,,,,,,,,,,,,,,,,,,,,,,,,"""-1"" means not a flare from a persistent source",
+70,RGB J2042+244,TeV J2042+244,310.5249999999999,24.447861111111113,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+71,B2 1420+32,TeV J1422+323,215.62658333333331,32.38623333333333,FSRQ,1,58868.0,58870.0,58870.0,2 days,MAGIC,14.3,100.0,7.799999999999999e-11,1.3e-11,,,4.22,0.24,,,,,3.57,0.29,,,,,,https://iris.unito.it/bitstream/2318/1877420/1/aa39687-20.pdf
+72,B2 1811+31,TeV J1813+317,273.39667791666665,31.73822777777778,IBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+73,GRB 201216C,TeV J0105+165,16.370333333333328,16.516111111111112,GRB,-1,,,,,,,,,,,,,,,,,,,,,,,,"""-1"" means not a flare from a persistent source",
+74,GRB 201015A,TeV J2337+534,354.3184166666666,53.4155,GRB,-1,,,,,,,,,,,,,,,,,,,,,,,,"""-1"" means not a flare from a persistent source",
+75,GRB 160821B,TeV J1839+125,279.9779583333333,62.39277777777778,GRB,-1,,,,,,,,,,,,,,,,,,,,,,,,"""-1"" means not a flare from a persistent source",
+76,1RXS J081201.8+023735,TeV J0812+026,123.00774999999996,2.625861111111111,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+77,PKS 0903-57,TeV J0904-575,136.22157916666663,-57.584939722222224,IBL,1,58951.0,58953.0,58951.0,,H.E.S.S.,,178.0,,,,,,,,,1.9,0.8,,,,,,,,https://www.sciencedirect.com/science/article/pii/S2214404826000510
+78,GB6 J1058+2817,TeV J1058+282,164.6245620833333,28.29617,BL Lac (class unclear),0,,,,,,,,,,,,,,,,,,,,,,,,,
+79,MRC 0910-208,TeV J0913-210,138.25091666666665,-21.055861111111113,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+80,1RXS J195815.6-301119,TeV J1958-301,299.56208333333325,-30.186611111111112,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+81,PKS 0346-27,TeV J0348-278,57.158333333333324,-27.820555555555554,FSRQ,1,59521.0,59521.0,59521.0,1 day,H.E.S.S.,5.4,133.0,,,,,6.6,1.2,,,,,,,,,,,Index is taken for CT1–4; 6.8 ± 1.3(stat) ± 0.2(sys) CT5,https://www.aanda.org/articles/aa/full_html/2026/02/aa57228-25/aa57228-25.html
+82,PKS 1413+135,TeV J1415+133,213.99499999999998,13.339916666666667,Blazar,0,,,,,,,,,,,,,,,,,,,,,,,,,
+83,GRB 221009A,TeV J1913+198,288.26249999999993,19.802500000000002,GRB,-1,,,,,,,,,,,,,,,,,,,,,,,,"""-1"" means not a flare from a persistent source",
+84,RBS 1366,TeV J1417+257,214.4861125,25.72395,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+85,OP 313,TeV J1310+323,197.6194325,32.34549527777778,FSRQ,1,60288.0,60297.0,60291.0,10 days,LST-1; MAGIC,12.0,60.0,,,,,,,,,,,1.99,0.55,,,,,"Sig. from LST-1, max among the detectors, also the enrgy range and intrnsic index",https://arxiv.org/pdf/2605.26681
+86,1ES 1028+511,TeV J1031+508,157.82716,50.89328277777778,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+87,3C 273,TeV J1229+020,187.27791541666664,2.052388333333333,FSRQ,0,,,,,,,,,,,,,,,,,,,,,,,,,
+88,Markarian 421,TeV J1104+382,166.07916666666665,38.19472222222222,HBL,1,49486.0,49487.0,49487.0,1 day,Whipple,,250.0,,,,,,,,,,,,,,,,,"Peak flux: 2.37 ± 0.36 × 10^-10 erg cm^-2 s^-1, qui: 2.86 ± 0.57 × 10^-11 erg cm^-2 s^-1",https://iopscience.iop.org/article/10.1086/309646/pdf
+88,Markarian 421,TeV J1104+382,166.07916666666665,38.19472222222222,HBL,2,50210.0,50210.0,50210.0,1 day,Whipple,,400.0,,,,,2.56,0.07,,,,,,,,,,,,"https://www.sciencedirect.com/science/article/abs/pii/S0927650513001552 , https://iopscience.iop.org/article/10.1086/311036/pdf "
+88,Markarian 421,TeV J1104+382,166.07916666666665,38.19472222222222,HBL,3,54588.0,54589.0,54589.0,1 day,Whipple,,400.0,,,,,2.111,0.057,,,,,,,,,,,PLEC index,https://www.sciencedirect.com/science/article/abs/pii/S0927650513001552 
+88,Markarian 421,TeV J1104+382,166.07916666666665,38.19472222222222,HBL,4,51967.0,51967.0,51967.0,1 day,Whipple; VERITAS,47.0,400.0,,,,,1.89,0.04,,,,,,,,,,,,https://www.sciencedirect.com/science/article/abs/pii/S0927650513001552 
+88,Markarian 421,TeV J1104+382,166.07916666666665,38.19472222222222,HBL,5,54622.0,54622.0,54622.0,1 day,MAGIC; VERITAS,66.0,400.0,3.75e-10,,,,2.78,0.09,,,,,2.59,0.08,,,,,"Peak flux is from the lightcurve plot, Sig from MAGIC (max. among the detectors)",https://arxiv.org/pdf/0906.5253
+88,Markarian 421,TeV J1104+382,166.07916666666665,38.19472222222222,HBL,6,55244.0,55247.0,55244.0,1 day,VERITAS,10.0,110.0,,,2.4e-10,,,,,,,,,,,,,,Peak: 11CU,https://iopscience.iop.org/article/10.3847/1538-4357/ab6612/pdf
+88,Markarian 421,TeV J1104+382,166.07916666666665,38.19472222222222,HBL,7,56393.0,56401.0,56395.0,9 days,MAGIC; VERITAS,,200.0,,,,,,,2.14,,0.45,,,,,,,,"Multiple flares during this period, Peak: 15 CU",https://iopscience.iop.org/article/10.3847/1538-4365/ab89b5/pdf
+88,Markarian 421,TeV J1104+382,166.07916666666665,38.19472222222222,HBL,8,56772.0,56772.0,56772.0,1 day,MAGIC,,300.0,,,,,,,2.11,0.03,0.119,0.014,,,,,,,"strongest flare during the mutiple flare period, peak 8 C.U., Qui: 0.5 C.U.","https://arxiv.org/pdf/2406.07140, https://iopscience.iop.org/article/10.3847/1538-4357/834/1/2/pdf"
+88,Markarian 421,TeV J1104+382,166.07916666666665,38.19472222222222,HBL,9,57788.0,57788.0,57788.0,1 day,MAGIC; FACT,,200.0,,,,,,,,,,,,,1.95,0.04,0.19,0.05,strongest flare during the mutiple flare period,https://arxiv.org/pdf/2106.05516
+89,Markarian 501,TeV J1653+397,253.4675,39.76027777777778,HBL,1,50549.0,50556.0,50554.0,7 days,Whipple,,350.0,4.05e-10,9.599999999999999e-11,,,,,,,,,,,,,,,,https://arxiv.org/pdf/astro-ph/9707179
+89,Markarian 501,TeV J1653+397,253.4675,39.76027777777778,HBL,2,50989.0,50994.0,50991.0,6 days,HEGRA,,500.0,7.9e-11,,,,1.92,0.3,,,,,,,,,,,"For model, ; exponential cutoff E₀ = 4.0 TeV",https://iopscience.iop.org/article/10.1086/309133/pdf
+89,Markarian 501,TeV J1653+397,253.4675,39.76027777777778,HBL,3,53551.0,53551.0,53551.0,1 day,MAGIC,24.7,100.0,1.108e-09,3.2e-11,,,,,1.89,0.06,0.35,0.09,,,1.73,0.06,0.3,0.08,,https://arxiv.org/pdf/astro-ph/0702008
+89,Markarian 501,TeV J1653+397,253.4675,39.76027777777778,HBL,4,53560.0,53560.0,53560.0,1 day,MAGIC,19.6,100.0,9.93e-10,3.8000000000000004e-11,,,,,2.06,0.07,0.36,0.16,,,1.91,0.07,0.27,0.14,,https://arxiv.org/pdf/astro-ph/0702008
+89,Markarian 501,TeV J1653+397,253.4675,39.76027777777778,HBL,5,54952.0,54953.0,54952.0,1 day,Whipple; VERITAS,,400.0,2.4000000000000002e-14,,3.8999999999999995e-11,,2.1,0.05,,,,,,,,,,,Whipple's Very high state is taken here,https://www.aanda.org/articles/aa/pdf/2016/10/aa28744-16.pdf
+89,Markarian 501,TeV J1653+397,253.4675,39.76027777777778,HBL,6,55851.0,55887.0,,,ARGO-YBJ,6.1,300.0,,,,,2.07,0.21,,,,,1.45,0.42,,,,,Two Instrinsic Index from low-IR and Franceschini(choosen this one),https://iopscience.iop.org/article/10.1088/0004-637X/758/1/2/pdf
+89,Markarian 501,TeV J1653+397,253.4675,39.76027777777778,HBL,7,56087.0,56087.0,56087.0,1 day,MAGIC; FACT,,200.0,5.6e-10,,,,,,,,,,2.02,0.03,,,,,Maxflux for above 1 TeV is 1x10-10 ph cm-2 -1,https://arxiv.org/pdf/1808.04300 
+89,Markarian 501,TeV J1653+397,253.4675,39.76027777777778,HBL,8,56831.0,56832.0,56831.0,1 day,H.E.S.S.; FACT,83.3,2000.0,3.8999999999999995e-11,,,,,,,,,,2.03,0.04,,,,,,"https://arxiv.org/pdf/1901.05209 , https://arxiv.org/pdf/1611.03983"
+89,Markarian 501,TeV J1653+397,253.4675,39.76027777777778,HBL,9,56854.0,56869.0,,2 weeks,MAGIC; FACT,,150.0,4.5e-10,,,,2.2,0.03,,,,,2.02,0.03,,,,,Maximum significance is taken; maximum flux above 1 TeV is 5.5x10-11 cm-2s-1,https://arxiv.org/pdf/2001.07729
+90,1ES 2344+514,TeV J2347+517,356.76666666666665,51.71361111111111,HBL,1,50071.0,50071.0,50071.0,1 day,Whipple,5.3,800.0,,,8.000000000000001e-13,3e-13,2.54,0.17,,,,,,,,,,,,https://iopscience.iop.org/article/10.1086/496968/pdf
+90,1ES 2344+514,TeV J2347+517,356.76666666666665,51.71361111111111,HBL,2,52897.0,,,4 days,GT-48,5.5,1000.0,,,,,,,,,,,,,,,,,Reported VHE burst flux: 1.85 ± 0.68 Crab,https://link.springer.com/article/10.1134/S106377370611003X 
+90,1ES 2344+514,TeV J2347+517,356.76666666666665,51.71361111111111,HBL,3,54441.0,54441.0,54441.0,1day,VERITAS,,300.0,6.759999999999999e-11,6.1999999999999994e-12,1.06e-11,8.999999999999999e-13,2.43,0.22,,,,,2.1,,,,,,,https://arxiv.org/pdf/1106.4594
+90,1ES 2344+514,TeV J2347+517,356.76666666666665,51.71361111111111,HBL,4,57603.0,57615.0,57611.0,,FACT; MAGIC,13.0,300.0,7.2e-11,9e-12,,,2.33,0.15,,,,,2.12,0.16,,,,,"Both leptonic and hadronic model describe the data, Sig. from MAGIC",https://arxiv.org/pdf/2006.06796
+90,1ES 2344+514,TeV J2347+517,356.76666666666665,51.71361111111111,HBL,5,58701.0,58703.0,58701.0,1 day,MAGIC,,300.0,2.58e-11,4.7e-12,,,,,,,,,1.9,0.2,,,,,,https://arxiv.org/pdf/2310.03922
+91,H 1426+428,TeV J1428+426,217.1358333333333,42.6725,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,"GT-48 Cherenkov telescope has found evidence of TeV flare in 2009, but not significant",
+92,1ES 1959+650,TeV J1959+651,299.99916666666667,65.14861111111112,HBL,1,52410.0,52414.0,,,Whipple; HEGRA,25.5,316.0,,,,,2.78,0.12,,,,,,,,,,,Sig. from HEGRA (maximum),"https://iopscience.iop.org/article/10.1086/380393/pdf,  https://iopscience.iop.org/article/10.1086/427406/pdf , https://www.aanda.org/articles/aa/pdf/2003/28/aafe161.pdf"
+92,1ES 1959+650,TeV J1959+651,299.99916666666667,65.14861111111112,HBL,2,52429.0,52429.0,52429.0,1 day,Whipple,15.3,316.0,,,,,2.82,0.15,,,,,,,,,,,Orphan VHE gamma ray flare,"https://iopscience.iop.org/article/10.1086/380393/pdf,  https://iopscience.iop.org/article/10.1086/427406/pdf , https://www.aanda.org/articles/aa/pdf/2003/28/aafe161.pdf"
+92,1ES 1959+650,TeV J1959+651,299.99916666666667,65.14861111111112,HBL,3,52466.0,52467.0,,,HEGRA,,2000.0,,,,,,,,,,,,,,,,,,https://iopscience.iop.org/article/10.1086/380393/pdf
+92,1ES 1959+650,TeV J1959+651,299.99916666666667,65.14861111111112,HBL,4,52469.0,52470.0,52470.0,,HEGRA,,2000.0,,,,,,,,,,,,,,,,,,https://iopscience.iop.org/article/10.1086/380393/pdf
+92,1ES 1959+650,TeV J1959+651,299.99916666666667,65.14861111111112,HBL,5,56067.0,56067.0,56067.0,,VERITAS,26.3,315.0,8e-11,,1.3999999999999999e-11,2e-12,2.6,0.1,,,,,,,,,,,,https://doi.org/10.1088/0004-637X/797/2/89
+92,1ES 1959+650,TeV J1959+651,299.99916666666667,65.14861111111112,HBL,6,57552.0,57552.0,57552.0,,MAGIC,,300.0,4.06e-10,1.3e-11,,,,,,,,,,,1.83,0.04,0.24,0.05,,https://www.aanda.org/articles/aa/pdf/2020/06/aa35450-19.pdf
+92,1ES 1959+650,TeV J1959+651,299.99916666666667,65.14861111111112,HBL,7,57553.0,57553.0,57553.0,,MAGIC,,300.0,3.28e-10,1.3e-11,,,,,,,,,,,1.86,0.05,0.36,0.07,,https://www.aanda.org/articles/aa/pdf/2020/06/aa35450-19.pdf
+92,1ES 1959+650,TeV J1959+651,299.99916666666667,65.14861111111112,HBL,8,57569.0,57570.0,57570.0,,MAGIC,,300.0,3.76e-10,8e-12,,,,,,,,,,,1.93,0.03,0.26,0.03,,https://www.aanda.org/articles/aa/pdf/2020/06/aa35450-19.pdf
+92,1ES 1959+650,TeV J1959+651,299.99916666666667,65.14861111111112,HBL,9,60324.0,60360.0,60347.0,,LHAASO-WCDA,15.68,1000.0,6.271999999999999e-11,6.58e-12,1.27e-12,2.1e-13,3.0,,,,,,2.48,0.21,,,,,,https://arxiv.org/pdf/2609.02853
+92,1ES 1959+650,TeV J1959+651,299.99916666666667,65.14861111111112,HBL,10,60386.0,60399.0,,,LHAASO-WCDA,9.66,1000.0,1.6079999999999998e-11,2.1200000000000003e-12,1.27e-12,2.1e-13,3.5,0.14,,,,,3.16,0.18,,,,,,https://arxiv.org/pdf/2609.02853
+92,1ES 1959+650,TeV J1959+651,299.99916666666667,65.14861111111112,HBL,11,60399.0,60441.0,,,LHAASO-WCDA,7.42,1000.0,5.179999999999999e-12,1.02e-12,1.27e-12,2.1e-13,3.3,,,,,,2.75,0.21,,,,,Mutiple peaks,https://arxiv.org/pdf/2609.02853
+93,1ES 1440+122,TeV J1443+120,220.81249999999997,12.003055555555555,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+94,PKS 2155-304,TeV J2158-302,329.7195833333333,-30.221666666666664,HBL,1,53944.0,53944.0,53944.0,< 1 day,H.E.S.S.,168.0,200.0,1.72e-09,5.000000000000001e-11,4.3200000000000003e-11,8.999999999999999e-13,,,,,,,,,,,,,"Multiple flares during this night, BPL: Γ1=2.71±0.06 stat​ ±0.10 sys​ , Γ 2​=3.53±0.05 stat​±0.10sys​ , Eb​ =430±22 stat​ ±80 sys","https://arxiv.org/pdf/1005.3702, https://iopscience.iop.org/article/10.1086/520635/pdf"
+94,PKS 2155-304,TeV J2158-302,329.7195833333333,-30.221666666666664,HBL,2,53945.0,53946.0,53945.0,< 1 day,H.E.S.S.,254.0,200.0,9.9e-10,,4.3200000000000003e-11,8.999999999999999e-13,,,3.54,0.06,1.05,0.2,,,2.73,0.06,1.23,0.2,Multiple flares during this night,"https://arxiv.org/pdf/1005.3702, https://www.aanda.org/articles/aa/full_html/2009/30/aa12128-09/aa12128-09.html"
+95,1ES 1218+304,TeV J1221+301,185.35958333333332,30.191388888888888,HBL,1,54856.0,54867.0,54861.0,~ 10 days,VERITAS,21.8,200.0,5.5e-11,,1.2199999999999999e-11,2.6000000000000002e-12,3.01,0.17,,,,,,,,,,,,https://arxiv.org/pdf/1001.2590
+95,1ES 1218+304,TeV J1221+301,185.35958333333332,30.191388888888888,HBL,2,54888.0,54888.0,54888.0,<1 day,VERITAS,11.1,200.0,4e-11,,1.2199999999999999e-11,2.6000000000000002e-12,,,,,,,,,,,,,,https://iopscience.iop.org/article/10.1088/0004-637X/788/2/158
+96,1ES 1101-232,TeV J1103-234,165.90208333333334,-23.495833333333334,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+97,TXS 0637-128,TeV J0640-128,100.02999999999999,-12.889999999999999,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+98,RGB J1243+364,TeV J1243+364,190.80306666666664,36.462221944444444,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+99,RX J0805.4+7534,TeV J0805+755,121.36,75.57,HBL,0,,,,,,,,,,,,,,,,,,,,,,,,,
+100,PKS 1725+123,Not in Catalogue yet; redshift 0.586,262.0291666666666,12.260833333333334,FSRQ,0,,,,,,,,,,,,,,,,,,,,,,,,,https://ui.adsabs.harvard.edu/abs/2025ATel17346....1W/abstract
