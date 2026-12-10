@@ -9,4 +9,4 @@ This folder contains notebooks for exploring the TeV flare catalogue. The analys
 
 ## Input files
 
-The notebooks read `tev_flare_catalogue.csv`. Keep that file in the location expected by the notebook, or update the file path if you store it elsewhere. `EDA-TeVProject.ipynb` also refers to `MKN421.txt` for an SED example.
+The notebooks read `tev_flare_catalogue.csv`. Keep that file in the location expected by the notebook, or update the file path if you store it elsewhere. 
